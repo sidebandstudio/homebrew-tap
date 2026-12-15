@@ -1,9 +1,9 @@
 cask "clawtrate" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.43"
-  sha256 arm:   "d2d2ac0a64454f7a41c80709c24869156c8f4d3250b801de5d2b508b35fbfbb4",
-         intel: "16799f7f665fb0921e75cf4e228d99d85e7aef995241c941720a9e2f103f9851"
+  version "0.2.44"
+  sha256 arm:   "fd4c775108f88f8713bdf8279139f94ca70c16e611baa52a5fbcf543b6a03b9d",
+         intel: "f1efc163a9100aa9c7ce4cb0305b15e0276c9614059dc9daef2b814f4eef248b"
 
   url "https://github.com/sidebandstudio/clawtrate/releases/download/v#{version}/Clawtrate-#{version}-mac-#{arch}.zip"
   name "Clawtrate"
