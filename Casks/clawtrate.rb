@@ -7,7 +7,7 @@ cask "clawtrate" do
 
   url "https://github.com/sidebandstudio/clawtrate/releases/download/v#{version}/Clawtrate-#{version}-mac-#{arch}.zip"
   name "Clawtrate"
-  desc "Desktop client for OpenClaw"
+  desc "Run bots with the AI agents you already use"
   homepage "https://clawtrate.dev/"
 
   # Clawtrate ships as GitHub prereleases for now, so they count here; drafts do not.
